@@ -1,3 +1,10 @@
+## [7.2.30](https://github.com/l4rm4nd/firezone/compare/v7.2.29...v7.2.30) (2026-12-01)
+
+
+### Bug Fixes
+
+* trigger ci ([1858b55](https://github.com/l4rm4nd/firezone/commit/1858b5567036a70722cf287e5fe06d726df543f9))
+
 ## [7.2.29](https://github.com/l4rm4nd/firezone/compare/v7.2.28...v7.2.29) (2026-11-21)
 
 
@@ -25,11 +32,4 @@
 ### Bug Fixes
 
 * trigger ci ([f264de9](https://github.com/l4rm4nd/firezone/commit/f264de9bdfe07915264809ce1646a353f1ad7238))
-
-## [7.2.25](https://github.com/l4rm4nd/firezone/compare/v7.2.24...v7.2.25) (2026-10-30)
-
-
-### Bug Fixes
-
-* bump libs fix cves ([0b5b979](https://github.com/l4rm4nd/firezone/commit/0b5b9797f5825f9bcfc522ef384e64a9c9dcfecf))
 
