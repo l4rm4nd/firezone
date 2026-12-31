@@ -1,3 +1,10 @@
+## [7.2.35](https://github.com/l4rm4nd/firezone/compare/v7.2.34...v7.2.35) (2026-12-31)
+
+
+### Bug Fixes
+
+* remove unused glob dependency ([7e5453a](https://github.com/l4rm4nd/firezone/commit/7e5453a0d78299238ec061e9c785039efc7c9614))
+
 ## [7.2.34](https://github.com/l4rm4nd/firezone/compare/v7.2.33...v7.2.34) (2026-12-30)
 
 
@@ -25,11 +32,4 @@
 ### Bug Fixes
 
 * trigger ci ([d81c62b](https://github.com/l4rm4nd/firezone/commit/d81c62bfafe8aca6b66e437688e099c4a9c07734))
-
-## [7.2.30](https://github.com/l4rm4nd/firezone/compare/v7.2.29...v7.2.30) (2026-12-01)
-
-
-### Bug Fixes
-
-* trigger ci ([1858b55](https://github.com/l4rm4nd/firezone/commit/1858b5567036a70722cf287e5fe06d726df543f9))
 
